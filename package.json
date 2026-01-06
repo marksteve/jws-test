@@ -2,6 +2,6 @@
   "name": "jws-test",
   "private": true,
   "dependencies": {
-    "jws": "^4.0.0"
+    "jws": "^4.0.1"
   }
 }
